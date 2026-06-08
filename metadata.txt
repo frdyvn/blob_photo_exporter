@@ -1,0 +1,17 @@
+[general]
+name=Blob Photo Exporter
+qgisMinimumVersion=3.0
+description=Exporte les photos stockées dans un champ binaire (blob) vers un dossier
+version=0.1
+author=CEN-NA - Frédérick YVONNE
+email=fyvonne@gmail.com
+about=Permet de choisir une couche, un champ binaire (blob) et un dossier de destination pour extraire les photos.
+tracker=
+repository=
+hasProcessingProvider=no
+tags=photo,blob,export,binary
+homepage=
+category=Vecteur
+icon=
+experimental=False
+deprecated=False
